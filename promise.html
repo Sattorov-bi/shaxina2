@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="Честные слова, воспоминания и извинение">
+  <title>Что я изменю</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="">
+
+<div class="ambient" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <main class="shell page-enter">
+    <header class="header">
+      <a class="brand track-link" href="index.html" data-track="Нажала на логотип">
+        <span class="brand__heart">♡</span>
+        <span class="brand__text">Несколько честных слов</span>
+      </a>
+      <div class="header__right">
+        <button class="sound-button" id="soundButton" type="button" aria-label="Включить или выключить звук">♪</button>
+        <div class="step">
+          <span>6 / 8</span>
+          <div class="progress"><i style="width:75%"></i></div>
+        </div>
+      </div>
+    </header>
+
+
+<section class="promise-layout">
+  <div class="promise-layout__intro">
+    <p class="eyebrow">Не просто обещания</p>
+    <h1 class="section-title">Что я обязан изменить независимо от твоего решения.</h1>
+    <p class="lead">
+      Изменения должны быть видны не в красивом сайте, а в поведении,
+      спокойствии и уважении к твоим границам.
+    </p>
+  </div>
+
+  <figure class="portrait-frame photo-tilt">
+    <img src="assets/photo10.jpg" alt="Спокойная фотография">
+    <figcaption>Здесь поставь спокойную фотографию, которую хочется сохранить</figcaption>
+  </figure>
+</section>
+
+<section class="promise-list">
+  <article>
+    <span>01</span>
+    <div><h3>Уважать паузу</h3><p>Не писать снова и снова, если человеку нужно пространство.</p></div>
+  </article>
+  <article>
+    <span>02</span>
+    <div><h3>Не превращать тревогу в контроль</h3><p>Спокойно говорить о чувствах, а не требовать доказательств.</p></div>
+  </article>
+  <article>
+    <span>03</span>
+    <div><h3>Сначала слушать</h3><p>Не готовить спорный ответ, пока ты говоришь, а стараться понять.</p></div>
+  </article>
+  <article>
+    <span>04</span>
+    <div><h3>Доказывать поступками</h3><p>Не ждать, что одно извинение автоматически вернёт доверие.</p></div>
+  </article>
+</section>
+
+<nav class="page-nav">
+  <a class="button button--ghost track-link" href="memories.html" data-track="Вернулась к воспоминаниям">← Назад</a>
+  <a class="button button--primary track-link" href="opinion.html" data-track="Перешла написать своё мнение">Написать мнение →</a>
+</nav>
+
+
+    <footer class="footer">
+      <p>Любой честный ответ будет принят. Любовь не должна становиться давлением.</p>
+      <button class="footer__link" id="changeConsent" type="button">Изменить режим отправки ответов</button>
+    </footer>
+  </main>
+
+<div class="consent" id="consentModal" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="consent__card">
+    <div class="consent__icon">♡</div>
+    <p class="eyebrow">Перед началом</p>
+    <h2 id="consentTitle">Как ты хочешь посмотреть этот сайт?</h2>
+    <p class="consent__text">
+      Можно просто читать. А можно разрешить отправлять Юсуфу только твои нажатия,
+      выбранные ответы и написанный тобой текст. Никаких паролей, контактов или геолокации.
+    </p>
+    <div class="consent__actions">
+      <button class="button button--primary" id="consentAllow">Читать и отправлять ответы</button>
+      <button class="button button--ghost" id="consentDeny">Просто посмотреть сайт</button>
+    </div>
+  </div>
+</div>
+
+  <audio id="ambientAudio" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="telegram-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

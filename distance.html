@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="Честные слова, воспоминания и извинение">
+  <title>Между нами были километры</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="">
+
+<div class="ambient" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <main class="shell page-enter">
+    <header class="header">
+      <a class="brand track-link" href="index.html" data-track="Нажала на логотип">
+        <span class="brand__heart">♡</span>
+        <span class="brand__text">Несколько честных слов</span>
+      </a>
+      <div class="header__right">
+        <button class="sound-button" id="soundButton" type="button" aria-label="Включить или выключить звук">♪</button>
+        <div class="step">
+          <span>4 / 8</span>
+          <div class="progress"><i style="width:50%"></i></div>
+        </div>
+      </div>
+    </header>
+
+
+<section class="distance-hero">
+  <div>
+    <p class="eyebrow">Отношения на расстоянии</p>
+    <h1 class="section-title">Мы были далеко, но каждый день пытались быть рядом.</h1>
+    <p class="lead">
+      Нашими встречами становились звонки. Объятиями — голосовые.
+      А обычное уведомление иногда меняло весь день.
+    </p>
+  </div>
+
+  <div class="world-card">
+    <div class="world-card__grid"></div>
+    <span class="world-card__point world-card__point--left">Ты</span>
+    <span class="world-card__route"><i>✦</i></span>
+    <span class="world-card__point world-card__point--right">Я</span>
+    <p>Километры между нами</p>
+  </div>
+</section>
+
+<section class="distance-gallery">
+  <figure class="photo-card photo-tilt">
+    <img src="assets/photo5.jpg" alt="Фотография на расстоянии">
+    <figcaption>Когда фотография заменяла встречу</figcaption>
+  </figure>
+  <div class="distance-copy">
+    <span>∞</span>
+    <h2>Расстояние учило ждать.</h2>
+    <p>
+      Но мне ещё нужно было научиться не превращать ожидание в требования,
+      тревогу — в контроль, а любовь — в спор.
+    </p>
+  </div>
+  <figure class="photo-card photo-tilt">
+    <img src="assets/photo6.jpg" alt="Любимое воспоминание">
+    <figcaption>Когда один кадр давал ощущение близости</figcaption>
+  </figure>
+</section>
+
+<nav class="page-nav">
+  <a class="button button--ghost track-link" href="apology.html" data-track="Вернулась к извинению">← Назад</a>
+  <a class="button button--primary track-link" href="memories.html" data-track="Перешла к воспоминаниям">Наши воспоминания →</a>
+</nav>
+
+
+    <footer class="footer">
+      <p>Любой честный ответ будет принят. Любовь не должна становиться давлением.</p>
+      <button class="footer__link" id="changeConsent" type="button">Изменить режим отправки ответов</button>
+    </footer>
+  </main>
+
+<div class="consent" id="consentModal" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="consent__card">
+    <div class="consent__icon">♡</div>
+    <p class="eyebrow">Перед началом</p>
+    <h2 id="consentTitle">Как ты хочешь посмотреть этот сайт?</h2>
+    <p class="consent__text">
+      Можно просто читать. А можно разрешить отправлять Юсуфу только твои нажатия,
+      выбранные ответы и написанный тобой текст. Никаких паролей, контактов или геолокации.
+    </p>
+    <div class="consent__actions">
+      <button class="button button--primary" id="consentAllow">Читать и отправлять ответы</button>
+      <button class="button button--ghost" id="consentDeny">Просто посмотреть сайт</button>
+    </div>
+  </div>
+</div>
+
+  <audio id="ambientAudio" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="telegram-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="Честные слова, воспоминания и извинение">
+  <title>Для тебя — от Юсуфа</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+
+<div class="ambient" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <main class="shell page-enter">
+    <header class="header">
+      <a class="brand track-link" href="index.html" data-track="Нажала на логотип">
+        <span class="brand__heart">♡</span>
+        <span class="brand__text">Несколько честных слов</span>
+      </a>
+      <div class="header__right">
+        <button class="sound-button" id="soundButton" type="button" aria-label="Включить или выключить звук">♪</button>
+        <div class="step">
+          <span>1 / 8</span>
+          <div class="progress"><i style="width:12%"></i></div>
+        </div>
+      </div>
+    </header>
+
+
+<section class="hero">
+  <div class="hero__media photo-tilt">
+    <img src="assets/photo1.jpg" alt="Главная фотография">
+    <div class="hero__shade"></div>
+    <div class="photo-label">
+      <span>Главная фотография</span>
+      <strong>Та, на которую я смотрел через расстояние</strong>
+    </div>
+  </div>
+
+  <div class="hero__content">
+    <p class="eyebrow">Не ещё одна попытка спорить</p>
+    <h1>Я хочу наконец говорить не громче, а честнее.</h1>
+    <p class="lead">
+      Мы были далеко друг от друга, но ты всё равно стала близким человеком.
+      Этот сайт не требует, чтобы ты забыла боль или сразу дала шанс.
+      Я хочу признать свою ошибку, вспомнить хорошее и оставить решение тебе.
+    </p>
+
+    <div class="hero__quote">
+      <span>«</span>
+      Я не хочу снова убеждать тебя словами. Я хочу начать с уважения.
+    </div>
+
+    <div class="actions">
+      <a class="button button--primary track-link" href="story.html" data-track="Начала читать сайт">
+        Прочитать мои слова <b>→</b>
+      </a>
+      <a class="button button--ghost track-link" href="memories.html" data-track="Сразу открыла воспоминания">
+        Сначала воспоминания
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="mini-strip">
+  <article>
+    <span>01</span>
+    <p>Без обвинений</p>
+  </article>
+  <article>
+    <span>02</span>
+    <p>Без давления</p>
+  </article>
+  <article>
+    <span>03</span>
+    <p>С уважением к твоему ответу</p>
+  </article>
+</section>
+
+
+    <footer class="footer">
+      <p>Любой честный ответ будет принят. Любовь не должна становиться давлением.</p>
+      <button class="footer__link" id="changeConsent" type="button">Изменить режим отправки ответов</button>
+    </footer>
+  </main>
+
+<div class="consent" id="consentModal" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="consent__card">
+    <div class="consent__icon">♡</div>
+    <p class="eyebrow">Перед началом</p>
+    <h2 id="consentTitle">Как ты хочешь посмотреть этот сайт?</h2>
+    <p class="consent__text">
+      Привет зайка моя я немог это сказать прям на чат но пожалуйста зайди через нотбук и читай 
+    </p>
+    <div class="consent__actions">
+      <button class="button button--primary" id="consentAllow">Нажми на меня ❤️ </button>
+      <button class="button button--ghost" id="consentDeny">Ошибка 404 </button>
+    </div>
+  </div>
+</div>
+
+  <audio id="ambientAudio" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="telegram-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

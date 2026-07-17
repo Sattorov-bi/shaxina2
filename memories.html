@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="Честные слова, воспоминания и извинение">
+  <title>Наши воспоминания</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="">
+
+<div class="ambient" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <main class="shell page-enter">
+    <header class="header">
+      <a class="brand track-link" href="index.html" data-track="Нажала на логотип">
+        <span class="brand__heart">♡</span>
+        <span class="brand__text">Несколько честных слов</span>
+      </a>
+      <div class="header__right">
+        <button class="sound-button" id="soundButton" type="button" aria-label="Включить или выключить звук">♪</button>
+        <div class="step">
+          <span>5 / 8</span>
+          <div class="progress"><i style="width:62%"></i></div>
+        </div>
+      </div>
+    </header>
+
+
+<section class="center-heading">
+  <p class="eyebrow">Спасибо за то, что было</p>
+  <h1 class="section-title">Даже если путь закончился, он не был пустым.</h1>
+  <p class="lead">
+    Я не показываю воспоминания, чтобы вызвать чувство вины.
+    Я просто хочу сказать: для меня всё это было настоящим.
+  </p>
+</section>
+
+<section class="memory-wall">
+  <figure class="memory-photo memory-photo--one photo-tilt">
+    <img src="assets/photo7.jpg" alt="Главное воспоминание">
+    <figcaption><span>01</span> Самый тёплый кадр</figcaption>
+  </figure>
+  <figure class="memory-photo memory-photo--two photo-tilt">
+    <img src="assets/photo8.jpg" alt="Ещё одно воспоминание">
+    <figcaption><span>02</span> Момент, понятный только нам</figcaption>
+  </figure>
+  <figure class="memory-photo memory-photo--three photo-tilt">
+    <img src="assets/photo9.jpg" alt="Фотография девушки">
+    <figcaption><span>03</span> Фото, которое хотелось пересматривать</figcaption>
+  </figure>
+  <article class="memory-note">
+    <span>♡</span>
+    <h3>Ночные разговоры</h3>
+    <p>Когда расстояние на несколько часов переставало существовать.</p>
+  </article>
+  <article class="memory-note">
+    <span>✉</span>
+    <h3>Сообщения</h3>
+    <p>Когда одно уведомление могло согреть сильнее любого длинного текста.</p>
+  </article>
+</section>
+
+<nav class="page-nav">
+  <a class="button button--ghost track-link" href="distance.html" data-track="Вернулась к странице о расстоянии">← Назад</a>
+  <a class="button button--primary track-link" href="promise.html" data-track="Перешла к изменениям">Что я изменю →</a>
+</nav>
+
+
+    <footer class="footer">
+      <p>Любой честный ответ будет принят. Любовь не должна становиться давлением.</p>
+      <button class="footer__link" id="changeConsent" type="button">Изменить режим отправки ответов</button>
+    </footer>
+  </main>
+
+<div class="consent" id="consentModal" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="consent__card">
+    <div class="consent__icon">♡</div>
+    <p class="eyebrow">Перед началом</p>
+    <h2 id="consentTitle">Как ты хочешь посмотреть этот сайт?</h2>
+    <p class="consent__text">
+      Можно просто читать. А можно разрешить отправлять Юсуфу только твои нажатия,
+      выбранные ответы и написанный тобой текст. Никаких паролей, контактов или геолокации.
+    </p>
+    <div class="consent__actions">
+      <button class="button button--primary" id="consentAllow">Читать и отправлять ответы</button>
+      <button class="button button--ghost" id="consentDeny">Просто посмотреть сайт</button>
+    </div>
+  </div>
+</div>
+
+  <audio id="ambientAudio" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="telegram-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

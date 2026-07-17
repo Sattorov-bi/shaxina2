@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка Telegram</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell setup-page">
+    <section class="setup-card">
+      <p class="eyebrow">Проверка проекта</p>
+      <h1 class="section-title">Telegram-подключение</h1>
+      <p class="lead">
+        Больше не нужен сервер, Vercel или START_SITE.bat.
+        Открой <b>telegram-config.js</b>, вставь токен и CHAT_ID, затем нажми тест.
+      </p>
+
+      <div class="setup-status" id="setupStatus">
+        <span class="loader"></span>
+        <p>Проверяю сервер…</p>
+      </div>
+
+      <button class="button button--primary" id="testTelegram" type="button">Отправить тестовое сообщение</button>
+      <a class="button button--ghost" href="index.html">Открыть сайт</a>
+
+      <div class="setup-help">
+        <h3>Нужно сделать только это</h3>
+        <ol>
+          <li>Открой <b>telegram-config.js</b>.</li>
+          <li>Вставь токен от <b>@BotFather</b>.</li>
+          <li>Вставь свой числовой <b>CHAT_ID</b>.</li>
+          <li>Напиши созданному боту <b>/start</b>.</li>
+          <li>Сохрани файл и нажми тест.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <script src="telegram-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

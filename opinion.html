@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="Честные слова, воспоминания и извинение">
+  <title>Твоё мнение</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="">
+
+<div class="ambient" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <main class="shell page-enter">
+    <header class="header">
+      <a class="brand track-link" href="index.html" data-track="Нажала на логотип">
+        <span class="brand__heart">♡</span>
+        <span class="brand__text">Несколько честных слов</span>
+      </a>
+      <div class="header__right">
+        <button class="sound-button" id="soundButton" type="button" aria-label="Включить или выключить звук">♪</button>
+        <div class="step">
+          <span>7 / 8</span>
+          <div class="progress"><i style="width:88%"></i></div>
+        </div>
+      </div>
+    </header>
+
+
+<section class="form-layout">
+  <div class="form-layout__intro">
+    <p class="eyebrow">Здесь важны твои слова</p>
+    <h1 class="section-title">Можно написать даже неприятную для меня правду.</h1>
+    <p class="lead">
+      Я не должен спорить с твоими чувствами. Выбери вариант и напиши то,
+      что мне действительно нужно понять.
+    </p>
+
+    <div class="telegram-state" id="telegramState">
+      <span></span>
+      <p>Проверяю подключение Telegram…</p>
+    </div>
+  </div>
+
+  <form class="response-form" id="opinionForm">
+    <div class="choice-list">
+      <label class="choice">
+        <input type="radio" name="feeling" value="Мне нужно время">
+        <span><b>Мне нужно время</b><small>Я пока не готова решать.</small></span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="feeling" value="Я готова спокойно поговорить">
+        <span><b>Готова поговорить</b><small>Но без давления и спора.</small></span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="feeling" value="Я не хочу продолжать отношения">
+        <span><b>Не хочу продолжать</b><small>Прошу уважать моё решение.</small></span>
+      </label>
+    </div>
+
+    <label class="field">
+      <span>Твои слова</span>
+      <textarea id="opinion" maxlength="3000" placeholder="Напиши всё, что считаешь нужным…"></textarea>
+      <small><i id="opinionCount">0</i> / 3000</small>
+    </label>
+
+    <button class="button button--primary button--wide" type="submit">
+      <span>Отправить Юсуфу в Telegram</span>
+      <b>↗</b>
+    </button>
+    <div class="status" id="status" aria-live="polite"></div>
+  </form>
+</section>
+
+<nav class="page-nav">
+  <a class="button button--ghost track-link" href="promise.html" data-track="Вернулась к обещаниям">← Назад</a>
+  <a class="button button--ghost track-link" href="final.html" data-track="Перешла к последнему вопросу">Последняя страница →</a>
+</nav>
+
+
+    <footer class="footer">
+      <p>Любой честный ответ будет принят. Любовь не должна становиться давлением.</p>
+      <button class="footer__link" id="changeConsent" type="button">Изменить режим отправки ответов</button>
+    </footer>
+  </main>
+
+<div class="consent" id="consentModal" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="consent__card">
+    <div class="consent__icon">♡</div>
+    <p class="eyebrow">Перед началом</p>
+    <h2 id="consentTitle">Как ты хочешь посмотреть этот сайт?</h2>
+    <p class="consent__text">
+      Можно просто читать. А можно разрешить отправлять Юсуфу только твои нажатия,
+      выбранные ответы и написанный тобой текст. Никаких паролей, контактов или геолокации.
+    </p>
+    <div class="consent__actions">
+      <button class="button button--primary" id="consentAllow">Читать и отправлять ответы</button>
+      <button class="button button--ghost" id="consentDeny">Просто посмотреть сайт</button>
+    </div>
+  </div>
+</div>
+
+  <audio id="ambientAudio" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="telegram-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

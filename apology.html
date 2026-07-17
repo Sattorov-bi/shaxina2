@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="Честные слова, воспоминания и извинение">
+  <title>Моё извинение</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="">
+
+<div class="ambient" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <main class="shell page-enter">
+    <header class="header">
+      <a class="brand track-link" href="index.html" data-track="Нажала на логотип">
+        <span class="brand__heart">♡</span>
+        <span class="brand__text">Несколько честных слов</span>
+      </a>
+      <div class="header__right">
+        <button class="sound-button" id="soundButton" type="button" aria-label="Включить или выключить звук">♪</button>
+        <div class="step">
+          <span>3 / 8</span>
+          <div class="progress"><i style="width:38%"></i></div>
+        </div>
+      </div>
+    </header>
+
+
+<section class="center-heading">
+  <p class="eyebrow">Моё извинение</p>
+  <h1 class="section-title">Прости не за то, что ты расстроилась. Прости за то, что я тебя расстроил.</h1>
+  <p class="lead">Я не хочу прятать свою ответственность за красивыми фразами.</p>
+</section>
+
+<section class="apology-grid">
+  <article class="apology-card">
+    <span class="apology-card__number">01</span>
+    <h3>За давление</h3>
+    <p>Мне не стоило добиваться ответа тогда, когда тебе хотелось тишины и пространства.</p>
+  </article>
+  <article class="apology-card apology-card--featured">
+    <span class="apology-card__number">02</span>
+    <h3>За спор</h3>
+    <p>Я пытался доказать свою правоту вместо того, чтобы услышать, почему тебе больно и неприятно.</p>
+  </article>
+  <article class="apology-card">
+    <span class="apology-card__number">03</span>
+    <h3>За повторение</h3>
+    <p>Я понимаю, почему ты сказала, что уже давала много шансов. Одних обещаний стало недостаточно.</p>
+  </article>
+</section>
+
+<section class="cinema-photo">
+  <img src="assets/photo4.jpg" alt="Её фотография рядом с извинением">
+  <div class="cinema-photo__overlay">
+    <p>Я не прошу немедленно забыть всё.</p>
+    <strong>Я прошу принять это как честное признание моей ошибки.</strong>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a class="button button--ghost track-link" href="story.html" data-track="Вернулась к истории ссоры">← Назад</a>
+  <a class="button button--primary track-link" href="distance.html" data-track="Перешла к странице о расстоянии">О расстоянии →</a>
+</nav>
+
+
+    <footer class="footer">
+      <p>Любой честный ответ будет принят. Любовь не должна становиться давлением.</p>
+      <button class="footer__link" id="changeConsent" type="button">Изменить режим отправки ответов</button>
+    </footer>
+  </main>
+
+<div class="consent" id="consentModal" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="consent__card">
+    <div class="consent__icon">♡</div>
+    <p class="eyebrow">Перед началом</p>
+    <h2 id="consentTitle">Как ты хочешь посмотреть этот сайт?</h2>
+    <p class="consent__text">
+      Можно просто читать. А можно разрешить отправлять Юсуфу только твои нажатия,
+      выбранные ответы и написанный тобой текст. Никаких паролей, контактов или геолокации.
+    </p>
+    <div class="consent__actions">
+      <button class="button button--primary" id="consentAllow">Читать и отправлять ответы</button>
+      <button class="button button--ghost" id="consentDeny">Просто посмотреть сайт</button>
+    </div>
+  </div>
+</div>
+
+  <audio id="ambientAudio" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="telegram-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
